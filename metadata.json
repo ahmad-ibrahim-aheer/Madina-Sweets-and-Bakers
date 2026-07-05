@@ -1,0 +1,6 @@
+{
+  "name": "Madina Sweets",
+  "description": "Madina Sweets (مدینہ مٹھائیاں) is a premier, budget-friendly bakery and sweet shop in Sargodha, Pakistan, famous for fresh celebration cakes, delicious traditional sweets (mithai), pastries, and warm customer service.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
